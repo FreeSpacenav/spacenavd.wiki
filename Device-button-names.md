@@ -1,7 +1,8 @@
 Table of Contents
 -----------------
   - [How to document button names](#how-to-document-button-names)
-  - [Space Pilot](#space-pilot)
+  - [Devices](#devices)
+    - [Space Pilot](#space-pilot)
 
 This is an effort to document the mapping between physical device buttons and their button numbers, across all known 6dof devices. If you have a device not listed in this page, please consider adding to the growing list of devices in this page. If you have a listed device and you discover an error in this page, please consider fixing it. If you don't want to make a github account, which is needed in order to edit this page, feel free to send the information over email at spacenav-users@lists.sourceforge.net
 
@@ -27,9 +28,10 @@ Alternatively you can use `spnavcfg` to discover the mapping between buttons and
 
 ![spnavcfg button hilighting](http://spacenav.sourceforge.net/images/spnavcfg_bnpress.png)
 
-Space Pilot
------------
+Devices
+-------
 
+### Space Pilot
 ![Space Pilot](http://spacenav.sourceforge.net/images/dev/spilot-thumb.png)
 
 | number | button label   |
