@@ -3,6 +3,7 @@ Table of Contents
   - [How to document button names](#how-to-document-button-names)
   - [Devices](#devices)
     - [Space Pilot](#space-pilot)
+    - [Space Navigator](#space-navigator)
 
 This is an effort to document the mapping between physical device buttons and their button numbers, across all known 6dof devices. If you have a device not listed in this page, please consider adding to the growing list of devices in this page. If you have a listed device and you discover an error in this page, please consider fixing it. If you don't want to make a github account, which is needed in order to edit this page, feel free to send the information over email at spacenav-users@lists.sourceforge.net
 
@@ -52,3 +53,11 @@ Devices
 | 18     | Dom            |
 | 19     | 3D (lock icon) |
 | 20     | Config         |
+
+### Space Navigator
+![Space Pilot](http://spacenav.sourceforge.net/images/dev/snav-thumb.png)
+
+| number | device button  |
+|--------|----------------|
+| 0      | left side      |
+| 1      | right side     |
