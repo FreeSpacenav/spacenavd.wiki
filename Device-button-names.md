@@ -11,7 +11,7 @@ This is an effort to document the mapping between physical device buttons and th
 
 How to document button names
 ----------------------------
-If you have a device not listed here, and you wish help us grow this list, the first step is to figure out the mapping the actual physical buttons and their button numbers. The easiest way to do that is to run the "simple" example program which comes with libspnav, press all the buttons and note the numbers printed for each one of them.
+If you have a device not listed here, and you wish help us grow this list, the first step is to figure out the mapping between the actual physical buttons and their button numbers. The easiest way to do that is to run the "simple" example program which comes with libspnav, press all the buttons and note the numbers printed for each one of them.
 
   - Download the latest libspnav release from https://github.com/FreeSpacenav/libspnav/releases extract it somewhere, and change into that directory.
   - run `./configure` and then `make` in the libspnav directory to build libspnav
