@@ -5,6 +5,7 @@ Table of Contents
     - [Space Pilot](#space-pilot)
     - [Space Navigator](#space-navigator)
     - [Magellan SpaceMouse](#magellan-spacemouse)
+    - [Spaceball 4000/5000](#spaceball-4000-5000)
 
 This is an effort to document the mapping between physical device buttons and their button numbers, across all known 6dof devices. If you have a device not listed in this page, please consider adding to the growing list of devices in this page. If you have a listed device and you discover an error in this page, please consider fixing it. If you don't want to make a github account, which is needed in order to edit this page, feel free to send the information over email at spacenav-users@lists.sourceforge.net
 
@@ -70,3 +71,13 @@ Devices
 |--------|----------------|
 | 0 - 7  | 1 - 8          |
 | 8      | * (asterisk)   |
+
+### Spaceball 4000/5000
+![Spaceball 4000/5000](http://spacenav.sourceforge.net/images/dev/sballflx-thumb.png)
+
+| number | button label   |
+|--------|----------------|
+| 0 - 8  | 1 - 9          |
+| 9      | A              |
+| 10     | B              |
+| 11     | C              |
