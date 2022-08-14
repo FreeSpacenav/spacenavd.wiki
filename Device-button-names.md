@@ -4,6 +4,7 @@ Table of Contents
   - [Devices](#devices)
     - [Space Pilot](#space-pilot)
     - [Space Navigator](#space-navigator)
+    - [SpaceMouse Pro](#spacemouse-pro)
     - [Magellan SpaceMouse](#magellan-spacemouse)
     - [Spaceball 4000/5000](#spaceball-40005000)
 
@@ -64,7 +65,8 @@ Devices
 | 0      | left side      |
 | 1      | right side     |
 
-### SpaceMouse Pro (3d Connexion)
+### SpaceMouse Pro
+![SpaceMouse Pro](http://spacenav.sourceforge.net/images/dev/spacemouse_pro-thumb.png)
 
 | number | button label  |
 |--------|---------------|
