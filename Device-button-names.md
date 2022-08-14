@@ -64,6 +64,26 @@ Devices
 | 0      | left side      |
 | 1      | right side     |
 
+### SpaceMouse Pro (3d Connexion)
+
+| number | button label  |
+|--------|---------------|
+| 0      | Menu          |
+| 1      | Fit           |
+| 2      | [T]           |
+| 4      | [R]           |
+| 5      | [F]           |
+| 8      | [ ]           |
+| 12     | 1             |
+| 13     | 2             |
+| 14     | 3             |
+| 15     | 4             |
+| 22     | Esc           |
+| 23     | Alt           |
+| 24     | Shift         |
+| 25     | Ctrl          |
+| 26     | Spacemouse    |
+
 ### Magellan SpaceMouse
 ![Magellan SpaceMouse](http://spacenav.sourceforge.net/images/dev/magsm-thumb.png)
 
