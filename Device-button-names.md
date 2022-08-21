@@ -5,6 +5,7 @@ Table of Contents
     - [Space Pilot](#space-pilot)
     - [Space Navigator](#space-navigator)
     - [SpaceMouse Pro](#spacemouse-pro)
+    - [SpaceMouse Enterprise](#spacemouse-enterprise)
     - [Magellan SpaceMouse](#magellan-spacemouse)
     - [Spaceball 4000/5000](#spaceball-40005000)
 
@@ -85,6 +86,35 @@ Devices
 | 24     | Shift         |
 | 25     | Ctrl          |
 | 26     | Spacemouse    |
+
+### SpaceMouse Enterprise
+
+| number | button label  |
+|--------|---------------|
+| 0      | Menu          |
+| 1      | Fit           |
+| 2      | [T]           |
+| 4      | [R]           |
+| 5      | [F]           |
+| 8      | [ ]           |
+| 10     | ISO1          |
+| 12     | 1             |
+| 13     | 2             |
+| 14     | 3             |
+| 15     | 4             |
+| 16     | 5             |
+| 17     | 6             |
+| 18     | 7             |
+| 19     | 8             |
+| 20     | 9             |
+| 21     | 10            |
+| 22     | Esc           |
+| 23     | Alt           |
+| 24     | Shift         |
+| 25     | Ctrl          |
+| 26     | Spacemouse    |
+| 35     | Enter         |
+| 36     | Delete        |
 
 ### Magellan SpaceMouse
 ![Magellan SpaceMouse](http://spacenav.sourceforge.net/images/dev/magsm-thumb.png)
