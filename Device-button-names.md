@@ -88,6 +88,7 @@ Devices
 | 26     | Spacemouse    |
 
 ### SpaceMouse Enterprise
+![SpaceMouse Enterprise](http://spacenav.sourceforge.net/images/dev/spacemouse_enterprise-thumb.png)
 
 | number | button label  |
 |--------|---------------|
