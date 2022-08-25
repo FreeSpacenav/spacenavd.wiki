@@ -69,6 +69,8 @@ Devices
 ### SpaceMouse Pro
 ![SpaceMouse Pro](http://spacenav.sourceforge.net/images/dev/spacemouse_pro-thumb.png)
 
+**There is currently a bug in spacenavd which affects the spacemouse pro and results in discontinuous button numbers. Do not rely on this table. The mappings will change as soon as the bug is fixed.**
+
 | number | button label  |
 |--------|---------------|
 | 0      | Menu          |
@@ -89,6 +91,8 @@ Devices
 
 ### SpaceMouse Enterprise
 ![SpaceMouse Enterprise](http://spacenav.sourceforge.net/images/dev/spacemouse_enterprise-thumb.png)
+
+**There is currently a bug in spacenavd which affects the spacemouse enterprise and results in discontinuous button numbers. Do not rely on this table. The mappings will change as soon as the bug is fixed.**
 
 | number | button label  |
 |--------|---------------|
