@@ -69,57 +69,64 @@ Devices
 ### SpaceMouse Pro
 ![SpaceMouse Pro](http://spacenav.sourceforge.net/images/dev/spacemouse_pro-thumb.png)
 
-**There is currently a bug in spacenavd which affects the spacemouse pro and results in discontinuous button numbers. Do not rely on this table. The mappings will change as soon as the bug is fixed.**
+There was a bug in spacenavd 1.0 which affected the spacemouse pro and resulted in discontinuous button numbers. This table corresponds to the fixed mappings, of the current spacenavd revision in git. Please verify these mappings if you have this device, and modify as needed or open an issue.
 
 | number | button label  |
 |--------|---------------|
-| 0      | Menu          |
-| 1      | Fit           |
-| 2      | [T]           |
-| 4      | [R]           |
-| 5      | [F]           |
-| 8      | [ ]           |
-| 12     | 1             |
-| 13     | 2             |
-| 14     | 3             |
-| 15     | 4             |
-| 22     | Esc           |
-| 23     | Alt           |
-| 24     | Shift         |
-| 25     | Ctrl          |
-| 26     | Spacemouse    |
+| 0      | 1             |
+| 1      | 2             |
+| 2      | 3             |
+| 3      | 4             |
+| 4      | Menu          |
+| 5      | Fit           |
+| 6      | [T]           |
+| 7      | [R]           |
+| 8      | [F]           |
+| 9      | [ ]           |
+| 10     | Lock          |
+| 11     | Esc           |
+| 12     | Alt           |
+| 13     | Shift         |
+| 14     | Ctrl          |
 
 ### SpaceMouse Enterprise
 ![SpaceMouse Enterprise](http://spacenav.sourceforge.net/images/dev/spacemouse_enterprise-thumb.png)
 
-**There is currently a bug in spacenavd which affects the spacemouse enterprise and results in discontinuous button numbers. Do not rely on this table. The mappings will change as soon as the bug is fixed.**
+There was a bug in spacenavd 1.0 which affected the spacemouse pro and resulted in discontinuous button numbers. This table corresponds to the fixed mappings, of the current spacenavd revision in git.
 
 | number | button label  |
 |--------|---------------|
-| 0      | Menu          |
-| 1      | Fit           |
-| 2      | [T]           |
-| 4      | [R]           |
-| 5      | [F]           |
-| 8      | [ ]           |
-| 10     | ISO1          |
-| 12     | 1             |
-| 13     | 2             |
-| 14     | 3             |
-| 15     | 4             |
-| 16     | 5             |
-| 17     | 6             |
-| 18     | 7             |
-| 19     | 8             |
-| 20     | 9             |
-| 21     | 10            |
-| 22     | Esc           |
-| 23     | Alt           |
-| 24     | Shift         |
-| 25     | Ctrl          |
-| 26     | Spacemouse    |
-| 35     | Enter         |
-| 36     | Delete        |
+| 0      | 1             |
+| 1      | 2             |
+| 2      | 3             |
+| 3      | 4             |
+| 4      | 5             |
+| 5      | 6             |
+| 6      | 7             |
+| 7      | 8             |
+| 8      | 9             |
+| 9      | 10            |
+| 10     | 11            |
+| 11     | 12            |
+| 12     | Menu          |
+| 13     | Fit           |
+| 14     | [T]           |
+| 15     | [R]           |
+| 16     | [F]           |
+| 17     | [ ]           |
+| 18     | Esc           |
+| 19     | Alt           |
+| 20     | Shift         |
+| 21     | Ctrl          |
+| 22     | Lock          |
+| 23     | Enter         |
+| 24     | Delete        |
+| 25     | Tab           |
+| 26     | Space         |
+| 27     | V1            |
+| 28     | V2            |
+| 29     | V3            |
+| 30     | ISO           |
 
 ### Magellan SpaceMouse
 ![Magellan SpaceMouse](http://spacenav.sourceforge.net/images/dev/magsm-thumb.png)
