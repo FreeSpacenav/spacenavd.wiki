@@ -60,7 +60,7 @@ Devices
 | 20     | Config         |
 
 ### Space Pilot Pro
-![Space Pilot Pro]
+![Space Pilot Pro]()
 
 | number | button label   |
 |--------|----------------|
