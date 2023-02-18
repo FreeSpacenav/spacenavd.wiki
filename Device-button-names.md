@@ -3,6 +3,7 @@ Table of Contents
   - [How to document button names](#how-to-document-button-names)
   - [Devices](#devices)
     - [Space Pilot](#space-pilot)
+    - [Space Pilot Pro](#space-pilot-pro)
     - [Space Navigator](#space-navigator)
     - [SpaceMouse Pro](#spacemouse-pro)
     - [SpaceMouse Enterprise](#spacemouse-enterprise)
@@ -57,6 +58,34 @@ Devices
 | 18     | Dom            |
 | 19     | 3D (lock icon) |
 | 20     | Config         |
+
+### Space Pilot Pro
+![Space Pilot Pro]
+
+| number | button label   |
+|--------|----------------|
+| 1 - 10 | 12 - 21        |
+| 2      | T              |
+| 6      | B              |
+| 5      | F              |
+| 7      | Bk             |
+| 4      | R              |
+| 3      | L              |
+| 10     | Iso1           |
+| 11     | Iso2           |
+| 8      | Clockwise      |
+| 9      | C-Clockwise    |
+| 22     | Esc            |
+| 23     | Alt            |
+| 24     | Shift          |
+| 25     | Ctrl           |
+| 1      | Fit            |
+| 0      | Menu           |
+| 29     | + (increase)   |
+| 30     | - (decrease)   |
+| 28     | Dom            |
+| 27     | PanZoom        |
+| 26     | Rotation       |
 
 ### Space Navigator
 ![Space Navigator](http://spacenav.sourceforge.net/images/dev/snav-thumb.png)
